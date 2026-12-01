@@ -3,7 +3,7 @@ This branch contains advanced methods and experimental features that have not be
 
 **USE AT YOUR OWN RISK.**
 
-> **Note**: This is a fork of [@Clutch152/scripts](https://github.com/Clutch152/scripts). All credit for the original work goes to @Clutch152 and the amazing community of contributors listed below.
+> **Note**: This is a fork of [@Clutch152/scripts](https://github.com/Clutch152/scripts) which was a fork of [@mading81/scripts](https://github.com/mading81/scripts). All credit for the original work goes to @mading81, @Clutch152, and the amazing community of contributors listed below.
 
 ## Script Collection and Implementation
 
